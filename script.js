@@ -1,8 +1,7 @@
 // Get the API key from OpenWeatherMap Dashboard
 const apiKey = "95d8ce976bda9da1787039ac74527046";
 const city = "London";
-const apiUrl =
-  "https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric";
+const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
 // API call using the fetch() function
 fetch(apiUrl)
@@ -23,9 +22,9 @@ fetch(apiUrl)
     const description = data.weather[0].description;
     const humidity = data.main.humidity;
 
-    console.log("Current temperature: ${temperature} deg C");
-    console.log("Weather description: ${description}");
-    console.log("Humidity: ${humidity}%");
+    console.log(`Current temperature: ${temperature} deg C`);
+    console.log(`Weather description: ${description}`);
+    console.log(`Humidity: ${humidity}%`);
   })
   .catch((error) => {
     // if there is an error with the req, log it here
